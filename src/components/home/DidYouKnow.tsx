@@ -1,3 +1,6 @@
+import { PawLogo } from "@/components/ui/PawLogo";
+import { ScrollReveal } from "@/components/ui/ScrollReveal";
+
 const facts = [
   "Een hond heeft 300 miljoen geurreceptoren. Mensen hebben er maar 6 miljoen.",
   "Honden kunnen tot 250 woorden en gebaren leren begrijpen.",
@@ -16,17 +19,27 @@ export function DidYouKnow() {
   const fact = facts[dayIndex];
 
   return (
-    <section className="max-w-4xl mx-auto px-4 py-12">
-      <div className="bg-snuf-brown-light rounded-2xl p-8 text-center relative overflow-hidden">
-        <div className="absolute inset-0 opacity-5" aria-hidden="true">
-          <div className="absolute top-2 left-8 text-3xl rotate-12">🐾</div>
-          <div className="absolute bottom-4 right-12 text-2xl -rotate-6">🐾</div>
-          <div className="absolute top-8 right-24 text-xl rotate-45">🐾</div>
+    <ScrollReveal>
+      <section className="max-w-4xl mx-auto px-4 py-12">
+        <div className="bg-gradient-to-br from-snuf-brown-dark to-snuf-brown rounded-3xl p-10 text-center relative overflow-hidden">
+          {/* Floating paws */}
+          <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
+            <PawLogo size={40} className="absolute top-4 left-8 text-white/5 animate-float" style={{ "--rotate": "12deg" } as React.CSSProperties} />
+            <PawLogo size={25} className="absolute bottom-6 right-12 text-white/5 animate-float" style={{ "--rotate": "-6deg", animationDelay: "1s" } as React.CSSProperties} />
+            <PawLogo size={30} className="absolute top-10 right-20 text-white/5 animate-float" style={{ "--rotate": "45deg", animationDelay: "2s" } as React.CSSProperties} />
+          </div>
+
+          <div className="relative">
+            <PawLogo size={36} className="text-snuf-orange mx-auto mb-4" />
+            <h3 className="font-serif font-bold text-white text-xl mb-4">
+              Wist je dat...
+            </h3>
+            <p className="text-white/70 max-w-lg mx-auto leading-relaxed text-lg">
+              {fact}
+            </p>
+          </div>
         </div>
-        <span className="text-3xl mb-4 block">🐾</span>
-        <h3 className="font-serif font-bold text-snuf-brown-dark text-lg mb-3">Wist je dat...</h3>
-        <p className="text-snuf-brown-dark/70 max-w-lg mx-auto leading-relaxed">{fact}</p>
-      </div>
-    </section>
+      </section>
+    </ScrollReveal>
   );
 }

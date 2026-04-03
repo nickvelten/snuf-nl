@@ -12,25 +12,59 @@ export function ArticleCard({ article, featured = false }: ArticleCardProps) {
   const { title, description, image } = article.frontmatter;
 
   return (
-    <article className={`group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow ${featured ? "md:col-span-2 md:grid md:grid-cols-2" : ""}`}>
+    <article
+      className={`group bg-white rounded-2xl overflow-hidden card-hover border border-snuf-brown/5 ${
+        featured ? "md:col-span-2 md:grid md:grid-cols-2" : ""
+      }`}
+    >
       <Link href={`/${article.category}/${article.slug}`} className="block">
-        <div className={`relative overflow-hidden bg-snuf-brown-light ${featured ? "h-48 md:h-full" : "h-48"}`}>
+        <div
+          className={`relative overflow-hidden bg-gradient-to-br from-snuf-brown-light to-snuf-cream ${
+            featured ? "h-48 md:h-full" : "h-48"
+          }`}
+        >
           {image ? (
-            <img src={image} alt={title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <img
+              src={image}
+              alt={title}
+              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
           ) : (
-            <div className="w-full h-full flex items-center justify-center text-4xl">{category?.icon || "🐕"}</div>
+            <div className="w-full h-full flex items-center justify-center text-5xl opacity-30">
+              {category?.icon || "🐕"}
+            </div>
           )}
+          {/* Gradient overlay on hover */}
+          <div className="absolute inset-0 bg-gradient-to-t from-snuf-brown-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
         </div>
       </Link>
-      <div className="p-5">
+
+      <div className="p-6">
         {category && (
-          <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-snuf-orange/10 text-snuf-orange mb-3">{category.name}</span>
+          <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-snuf-orange/10 text-snuf-orange mb-3">
+            {category.name}
+          </span>
         )}
         <Link href={`/${article.category}/${article.slug}`}>
-          <h3 className={`font-serif font-bold text-snuf-brown-dark group-hover:text-snuf-orange transition-colors mb-2 ${featured ? "text-xl" : "text-lg"}`}>{title}</h3>
+          <h3
+            className={`font-serif font-bold text-snuf-brown-dark group-hover:text-snuf-orange transition-colors duration-200 mb-2 leading-snug ${
+              featured ? "text-xl" : "text-lg"
+            }`}
+          >
+            {title}
+          </h3>
         </Link>
-        <p className="text-sm text-snuf-brown-dark/60 line-clamp-2 mb-3">{description}</p>
-        <span className="text-xs text-snuf-brown/40">{article.readingTime} min leestijd</span>
+        <p className="text-sm text-snuf-brown-dark/50 line-clamp-2 mb-4 leading-relaxed">
+          {description}
+        </p>
+        <div className="flex items-center justify-between">
+          <span className="text-xs text-snuf-brown/40 font-medium">
+            {article.readingTime} min leestijd
+          </span>
+          <span className="text-xs text-snuf-orange font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+            Lees meer →
+          </span>
+        </div>
       </div>
     </article>
   );

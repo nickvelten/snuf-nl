@@ -1,25 +1,29 @@
 import Link from "next/link";
 import { categories } from "@/lib/categories";
 import { MobileMenu } from "./MobileMenu";
+import { PawLogo } from "@/components/ui/PawLogo";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-snuf-brown-light">
+    <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-snuf-brown/10 shadow-sm">
       <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 group">
-          <span className="text-2xl" aria-hidden="true">🐾</span>
-          <span className="text-2xl font-serif font-bold text-snuf-brown-dark group-hover:text-snuf-brown transition-colors">
-            Snuf
+        <Link href="/" className="flex items-center gap-2.5 group">
+          <PawLogo
+            size={28}
+            className="text-snuf-orange group-hover:text-snuf-brown transition-colors duration-300"
+          />
+          <span className="text-xl font-serif font-bold text-snuf-brown-dark tracking-tight group-hover:text-snuf-brown transition-colors duration-300">
+            Snuf<span className="text-snuf-orange">.nl</span>
           </span>
         </Link>
 
         <nav className="hidden lg:block" aria-label="Hoofdnavigatie">
-          <ul className="flex items-center gap-6">
+          <ul className="flex items-center gap-1">
             {categories.map((cat) => (
               <li key={cat.slug}>
                 <Link
                   href={`/${cat.slug}`}
-                  className="text-sm font-medium text-snuf-brown-dark/70 hover:text-snuf-orange transition-colors"
+                  className="px-3 py-2 rounded-lg text-sm font-medium text-snuf-brown-dark/70 hover:text-snuf-orange hover:bg-snuf-orange/5 transition-all duration-200"
                 >
                   {cat.name}
                 </Link>
@@ -28,7 +32,7 @@ export function Header() {
             <li>
               <Link
                 href="/blog"
-                className="text-sm font-medium text-snuf-brown-dark/70 hover:text-snuf-orange transition-colors"
+                className="px-3 py-2 rounded-lg text-sm font-medium text-snuf-brown-dark/70 hover:text-snuf-orange hover:bg-snuf-orange/5 transition-all duration-200"
               >
                 Blog
               </Link>
