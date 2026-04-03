@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-snuf-brown: #8B5E3C;
+  --color-snuf-brown-dark: #3D2B1F;
+  --color-snuf-brown-light: #F5E6D3;
+  --color-snuf-cream: #FFF8F0;
+  --color-snuf-orange: #E8883C;
+  --color-snuf-green: #5A7247;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-snuf-cream);
+  color: var(--color-snuf-brown-dark);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background-color: var(--color-snuf-brown-light);
+  color: var(--color-snuf-brown-dark);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.prose h2 {
+  color: var(--color-snuf-brown);
+  font-family: var(--font-serif);
+  margin-top: 2em;
+  margin-bottom: 0.75em;
+}
+
+.prose h3 {
+  color: var(--color-snuf-brown-dark);
+  font-family: var(--font-serif);
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+.prose a {
+  color: var(--color-snuf-orange);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose a:hover {
+  color: var(--color-snuf-brown);
+}
+
+.prose img {
+  border-radius: 12px;
+}
+
+.prose blockquote {
+  border-left-color: var(--color-snuf-orange);
+  background-color: var(--color-snuf-brown-light);
+  padding: 1rem 1.5rem;
+  border-radius: 0 12px 12px 0;
+}
+
+.prose ul li::marker {
+  color: var(--color-snuf-orange);
+}
+
+.prose ol li::marker {
+  color: var(--color-snuf-orange);
 }
