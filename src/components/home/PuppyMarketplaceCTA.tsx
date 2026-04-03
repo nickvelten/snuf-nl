@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { PawLogo } from "@/components/ui/PawLogo";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
@@ -129,6 +130,12 @@ export function PuppyMarketplaceCTA() {
                     Inschrijven
                   </button>
                 </form>
+                <Link
+                  href="/marktplaats"
+                  className="inline-block mt-3 text-sm text-white/50 hover:text-white transition-colors"
+                >
+                  Bekijk een preview &rarr;
+                </Link>
               </div>
             </div>
           </div>

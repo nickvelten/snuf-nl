@@ -37,6 +37,23 @@ export function Header() {
                 Blog
               </Link>
             </li>
+            <li>
+              <Link
+                href="/quiz"
+                className="px-3 py-2 rounded-lg text-sm font-medium text-snuf-brown-dark/70 hover:text-snuf-orange hover:bg-snuf-orange/5 transition-all duration-200"
+              >
+                Rassenwijzer
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/marktplaats"
+                className="px-3 py-2 rounded-lg text-sm font-medium text-snuf-brown-dark/70 hover:text-snuf-orange hover:bg-snuf-orange/5 transition-all duration-200 flex items-center"
+              >
+                Marktplaats
+                <span className="ml-1 px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-snuf-orange text-white">Soon</span>
+              </Link>
+            </li>
           </ul>
         </nav>
 

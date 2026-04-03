@@ -52,6 +52,27 @@ export function MobileMenu() {
                   <span className="font-medium">Blog</span>
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/quiz"
+                  className="flex items-center gap-3 py-2 text-snuf-brown-dark hover:text-snuf-orange transition-colors"
+                  onClick={() => setIsOpen(false)}
+                >
+                  <span>🎯</span>
+                  <span className="font-medium">Rassenwijzer</span>
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/marktplaats"
+                  className="flex items-center gap-3 py-2 text-snuf-brown-dark hover:text-snuf-orange transition-colors"
+                  onClick={() => setIsOpen(false)}
+                >
+                  <span>🐶</span>
+                  <span className="font-medium">Marktplaats</span>
+                  <span className="ml-auto px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-snuf-orange text-white">Soon</span>
+                </Link>
+              </li>
             </ul>
           </nav>
         </div>
