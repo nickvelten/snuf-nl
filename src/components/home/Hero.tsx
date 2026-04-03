@@ -25,7 +25,7 @@ export function Hero() {
             </span>
           </div>
 
-          <h1 className="animate-fade-in-delay-1 text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-[1.1] mb-6">
+          <h1 className="animate-fade-in-delay-1 text-3xl md:text-4xl lg:text-[3.25rem] font-serif font-bold text-white leading-[1.15] mb-6">
             Alles wat je wilt weten over{" "}
             <span className="text-snuf-orange">honden</span>
           </h1>

@@ -1,19 +1,19 @@
 import Link from "next/link";
 import { categories } from "@/lib/categories";
 import { MobileMenu } from "./MobileMenu";
-import { PawLogo } from "@/components/ui/PawLogo";
+import { SnufBrandLogo } from "@/components/ui/PawLogo";
 
 export function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-snuf-brown/10 shadow-sm">
       <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2.5 group">
-          <PawLogo
-            size={28}
+        <Link href="/" className="flex items-center gap-2 group">
+          <SnufBrandLogo
+            size={30}
             className="text-snuf-orange group-hover:text-snuf-brown transition-colors duration-300"
           />
-          <span className="text-xl font-serif font-bold text-snuf-brown-dark tracking-tight group-hover:text-snuf-brown transition-colors duration-300">
-            Snuf<span className="text-snuf-orange">.nl</span>
+          <span className="text-lg font-serif font-bold text-snuf-brown-dark tracking-tight group-hover:text-snuf-brown transition-colors duration-300">
+            snuf<span className="text-snuf-orange">.nl</span>
           </span>
         </Link>
 

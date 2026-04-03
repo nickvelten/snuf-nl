@@ -7,9 +7,10 @@ interface BreadcrumbItem {
 
 interface BreadcrumbsProps {
   items: BreadcrumbItem[];
+  variant?: "light" | "dark";
 }
 
-export function Breadcrumbs({ items }: BreadcrumbsProps) {
+export function Breadcrumbs({ items, variant = "light" }: BreadcrumbsProps) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -24,15 +25,15 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <nav aria-label="Breadcrumb" className="text-sm text-snuf-brown/60">
-        <ol className="flex items-center gap-2">
+      <nav aria-label="Breadcrumb" className={`text-sm ${variant === "dark" ? "text-white/40" : "text-snuf-brown/60"}`}>
+        <ol className="flex items-center gap-2 flex-wrap">
           {items.map((item, i) => (
             <li key={i} className="flex items-center gap-2">
               {i > 0 && <span aria-hidden="true">/</span>}
               {item.href ? (
-                <Link href={item.href} className="hover:text-snuf-orange transition-colors">{item.label}</Link>
+                <Link href={item.href} className={`hover:text-snuf-orange transition-colors ${variant === "dark" ? "text-white/50 hover:text-white" : ""}`}>{item.label}</Link>
               ) : (
-                <span className="text-snuf-brown-dark">{item.label}</span>
+                <span className={`${variant === "dark" ? "text-white/70" : "text-snuf-brown-dark"} line-clamp-1`}>{item.label}</span>
               )}
             </li>
           ))}

@@ -11,11 +11,11 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <PuppyMarketplaceCTA />
       <CategoryCards />
       <PawDivider />
       <FeaturedArticles />
       <DidYouKnow />
-      <PuppyMarketplaceCTA />
       <LatestArticles />
       <NewsletterCTA />
     </>
