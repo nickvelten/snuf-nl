@@ -49,7 +49,7 @@ export default function QuizPage() {
             </span>
           </div>
 
-          <h1 className="animate-fade-in-delay-1 text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-white leading-tight mb-4">
+          <h1 className="animate-fade-in-delay-1 text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-white leading-tight mb-4">
             Welk hondenras past bij{" "}
             <span className="text-snuf-orange">mij</span>?
           </h1>

@@ -47,7 +47,7 @@ export function ArticleCard({ article, featured = false }: ArticleCardProps) {
         )}
         <Link href={`/${article.category}/${article.slug}`}>
           <h3
-            className={`font-serif font-bold text-snuf-brown-dark group-hover:text-snuf-orange transition-colors duration-200 mb-2 leading-snug ${
+            className={`font-heading font-bold text-snuf-brown-dark group-hover:text-snuf-orange transition-colors duration-200 mb-2 leading-snug ${
               featured ? "text-xl" : "text-lg"
             }`}
           >

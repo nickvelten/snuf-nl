@@ -8,7 +8,7 @@ export default function ContactPage() {
     <div className="max-w-3xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Contact" }]} />
       <div className="mt-8">
-        <h1 className="text-3xl md:text-4xl font-serif font-bold text-snuf-brown-dark mb-4">Contact</h1>
+        <h1 className="text-3xl md:text-4xl font-heading font-bold text-snuf-brown-dark mb-4">Contact</h1>
         <p className="text-lg text-snuf-brown-dark/60 mb-8">Heb je een vraag, suggestie of wil je samenwerken? Neem gerust contact met ons op.</p>
         <form className="space-y-6">
           <div>

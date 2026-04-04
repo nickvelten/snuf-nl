@@ -24,7 +24,7 @@ export function Hero() {
             </span>
           </div>
 
-          <h1 className="animate-fade-in-delay-1 text-3xl md:text-4xl lg:text-[3.25rem] font-serif font-bold text-white leading-[1.15] mb-6">
+          <h1 className="animate-fade-in-delay-1 text-3xl md:text-4xl lg:text-[3.25rem] font-heading font-bold text-white leading-[1.15] mb-6">
             Vind jouw <span className="text-snuf-orange">perfecte hond</span>
           </h1>
 
@@ -45,15 +45,15 @@ export function Hero() {
         {/* Stats bar */}
         <div className="animate-fade-in-delay-3 mt-14 grid grid-cols-3 gap-8 max-w-lg">
           <div className="text-center">
-            <div className="text-2xl md:text-3xl font-serif font-bold text-white">20+</div>
+            <div className="text-2xl md:text-3xl font-heading font-bold text-white">20+</div>
             <div className="text-xs text-white/50 mt-1">Hondenrassen</div>
           </div>
           <div className="text-center border-x border-white/10">
-            <div className="text-2xl md:text-3xl font-serif font-bold text-snuf-orange">Quiz</div>
+            <div className="text-2xl md:text-3xl font-heading font-bold text-snuf-orange">Quiz</div>
             <div className="text-xs text-white/50 mt-1">Rassenwijzer</div>
           </div>
           <div className="text-center">
-            <div className="text-2xl md:text-3xl font-serif font-bold text-white">100%</div>
+            <div className="text-2xl md:text-3xl font-heading font-bold text-white">100%</div>
             <div className="text-xs text-white/50 mt-1">Geverifieerd</div>
           </div>
         </div>

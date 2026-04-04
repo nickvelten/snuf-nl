@@ -105,7 +105,7 @@ export function BreedQuiz() {
         }`}
       >
         {/* Question */}
-        <h2 className="text-2xl md:text-3xl font-serif font-bold text-snuf-brown-dark mb-2">
+        <h2 className="text-2xl md:text-3xl font-heading font-bold text-snuf-brown-dark mb-2">
           {step.question}
         </h2>
         <p className="text-snuf-brown/60 mb-8">
@@ -231,7 +231,7 @@ function ResultsView({
           <PawLogo size={14} className="text-snuf-orange" />
           Jouw resultaten
         </div>
-        <h2 className="text-3xl md:text-4xl font-serif font-bold text-snuf-brown-dark mb-3">
+        <h2 className="text-3xl md:text-4xl font-heading font-bold text-snuf-brown-dark mb-3">
           Jouw ideale hondenrassen
         </h2>
         <p className="text-snuf-brown/60 text-lg">
@@ -274,7 +274,7 @@ function ResultsView({
               {/* Content */}
               <div className="flex-1 min-w-0">
                 <div className="flex flex-col sm:flex-row sm:items-center gap-2 mb-2">
-                  <h3 className="text-xl font-serif font-bold text-snuf-brown-dark">
+                  <h3 className="text-xl font-heading font-bold text-snuf-brown-dark">
                     {index + 1}. {result.breed.name}
                   </h3>
                   <span
@@ -316,7 +316,7 @@ function ResultsView({
       {/* Share section */}
       <div className="mt-10 text-center animate-fade-in-delay-3">
         <div className="bg-white rounded-2xl border border-snuf-brown-light p-6">
-          <h3 className="font-serif font-bold text-snuf-brown-dark text-lg mb-3">
+          <h3 className="font-heading font-bold text-snuf-brown-dark text-lg mb-3">
             Deel je resultaat
           </h3>
           <p className="text-snuf-brown/60 text-sm mb-4">

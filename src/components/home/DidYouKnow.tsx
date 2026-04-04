@@ -31,7 +31,7 @@ export function DidYouKnow() {
 
           <div className="relative">
             <PawLogo size={36} className="text-snuf-orange mx-auto mb-4" />
-            <h3 className="font-serif font-bold text-white text-xl mb-4">
+            <h3 className="font-heading font-bold text-white text-xl mb-4">
               Wist je dat...
             </h3>
             <p className="text-white/70 max-w-lg mx-auto leading-relaxed text-lg">

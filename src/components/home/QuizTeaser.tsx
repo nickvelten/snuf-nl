@@ -26,7 +26,7 @@ export function QuizTeaser() {
               <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-snuf-orange/20 text-snuf-orange text-xs font-bold uppercase tracking-wider mb-4">
                 Rassenwijzer
               </span>
-              <h2 className="text-2xl md:text-3xl font-serif font-bold text-white leading-snug mb-4">
+              <h2 className="text-2xl md:text-3xl font-heading font-bold text-white leading-snug mb-4">
                 Welk hondenras past bij jou?
               </h2>
               <p className="text-white/60 leading-relaxed mb-8">

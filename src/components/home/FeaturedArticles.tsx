@@ -14,7 +14,7 @@ export function FeaturedArticles() {
       <ScrollReveal>
         <div className="mb-10">
           <span className="text-sm font-semibold text-snuf-orange uppercase tracking-wider">Populair</span>
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-snuf-brown-dark mt-2">
+          <h2 className="text-3xl md:text-4xl font-heading font-bold text-snuf-brown-dark mt-2">
             Meest gelezen artikelen
           </h2>
         </div>

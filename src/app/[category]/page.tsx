@@ -32,7 +32,7 @@ export default async function CategoryPage({ params }: Props) {
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: cat.name }]} />
       <div className="mt-8 mb-12">
         <span className="text-4xl mb-4 block">{cat.icon}</span>
-        <h1 className="text-3xl md:text-4xl font-serif font-bold text-snuf-brown-dark mb-4">{cat.name}</h1>
+        <h1 className="text-3xl md:text-4xl font-heading font-bold text-snuf-brown-dark mb-4">{cat.name}</h1>
         <p className="text-lg text-snuf-brown-dark/60 max-w-2xl">{cat.description}</p>
       </div>
       {articles.length > 0 ? (

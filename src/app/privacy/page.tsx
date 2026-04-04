@@ -8,7 +8,7 @@ export default function PrivacyPage() {
     <div className="max-w-3xl mx-auto px-4 py-8">
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Privacy & Disclaimer" }]} />
       <article className="mt-8 prose prose-lg">
-        <h1 className="text-3xl md:text-4xl font-serif font-bold text-snuf-brown-dark">Privacy &amp; Disclaimer</h1>
+        <h1 className="text-3xl md:text-4xl font-heading font-bold text-snuf-brown-dark">Privacy &amp; Disclaimer</h1>
         <h2>Privacybeleid</h2>
         <p>Snuf.nl respecteert de privacy van alle bezoekers van de website. We verzamelen alleen gegevens die je vrijwillig aan ons verstrekt, zoals via het contactformulier of de nieuwsbrief.</p>
         <h3>Welke gegevens verzamelen we?</h3>

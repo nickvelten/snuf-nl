@@ -15,7 +15,7 @@ export function NewsletterCTA() {
 
         <div className="relative max-w-2xl mx-auto px-4 text-center">
           <PawLogo size={40} className="text-white/30 mx-auto mb-6" />
-          <h2 className="text-3xl md:text-4xl font-serif font-bold mb-4">
+          <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
             Blijf op de hoogte!
           </h2>
           <p className="text-white/80 mb-10 text-lg max-w-md mx-auto">

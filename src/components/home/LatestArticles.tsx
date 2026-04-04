@@ -13,7 +13,7 @@ export function LatestArticles() {
         <div className="flex items-end justify-between mb-10">
           <div>
             <span className="text-sm font-semibold text-snuf-orange uppercase tracking-wider">Nieuw</span>
-            <h2 className="text-3xl md:text-4xl font-serif font-bold text-snuf-brown-dark mt-2">
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-snuf-brown-dark mt-2">
               Nieuwste artikelen
             </h2>
           </div>

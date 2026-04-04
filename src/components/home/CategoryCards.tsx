@@ -8,7 +8,7 @@ export function CategoryCards() {
       <ScrollReveal>
         <div className="text-center mb-12">
           <span className="text-sm font-semibold text-snuf-orange uppercase tracking-wider">Categorieën</span>
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-snuf-brown-dark mt-2">
+          <h2 className="text-3xl md:text-4xl font-heading font-bold text-snuf-brown-dark mt-2">
             Ontdek Snuf
           </h2>
           <p className="text-snuf-brown-dark/50 mt-3 max-w-md mx-auto">
@@ -26,7 +26,7 @@ export function CategoryCards() {
               <div className="w-14 h-14 rounded-2xl bg-snuf-orange/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-snuf-orange/20 transition-colors duration-300">
                 <span className="text-2xl">{cat.icon}</span>
               </div>
-              <h3 className="font-serif font-bold text-snuf-brown-dark group-hover:text-snuf-orange transition-colors duration-200 text-sm">
+              <h3 className="font-heading font-bold text-snuf-brown-dark group-hover:text-snuf-orange transition-colors duration-200 text-sm">
                 {cat.name}
               </h3>
               <p className="text-xs text-snuf-brown-dark/40 mt-2 line-clamp-2">

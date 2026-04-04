@@ -43,7 +43,7 @@ export function TableOfContents() {
 
   return (
     <nav className="hidden lg:block sticky top-24" aria-label="Inhoudsopgave">
-      <h4 className="font-serif font-bold text-snuf-brown mb-3 text-sm uppercase tracking-wide">
+      <h4 className="font-heading font-bold text-snuf-brown mb-3 text-sm uppercase tracking-wide">
         Inhoudsopgave
       </h4>
       <ul className="space-y-2 text-sm">

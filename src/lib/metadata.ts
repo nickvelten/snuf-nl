@@ -2,7 +2,7 @@ import { Metadata } from "next";
 
 const SITE_NAME = "Snuf.nl";
 const SITE_URL = "https://snuf.nl";
-const SITE_DESCRIPTION = "Dé hondenwebsite van Nederland. Alles over hondenrassen, training, gezondheid, voeding en het leven met een hond.";
+const SITE_DESCRIPTION = "De veiligste puppy marktplaats van Nederland. Vind jouw droomhond bij geverifieerde fokkers met gezondheidsgaranties.";
 
 export function createMetadata({
   title,

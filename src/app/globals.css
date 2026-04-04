@@ -1,42 +1,55 @@
 @import "tailwindcss";
 
 @theme {
-  --color-snuf-brown: #8B5E3C;
-  --color-snuf-brown-dark: #3D2B1F;
-  --color-snuf-brown-light: #F5E6D3;
-  --color-snuf-cream: #FFF8F0;
   --color-snuf-orange: #E8883C;
-  --color-snuf-green: #5A7247;
+  --color-snuf-orange-light: #FEF3E8;
+  --color-snuf-teal: #0D9488;
+  --color-snuf-teal-light: #ECFDF5;
+  --color-snuf-surface: #F9FAFB;
+  --color-snuf-border: #E5E7EB;
+  --color-snuf-text: #111827;
+  --color-snuf-text-muted: #6B7280;
+  --color-snuf-text-light: #9CA3AF;
 
-  --font-serif: "Fraunces", Georgia, serif;
+  /* Legacy colors kept for article pages */
+  --color-snuf-brown: #8B5E3C;
+  --color-snuf-brown-dark: #111827;
+  --color-snuf-brown-light: #F5E6D3;
+  --color-snuf-cream: #FFFFFF;
+  --color-snuf-green: #0D9488;
+
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
   --font-sans: "DM Sans", system-ui, sans-serif;
 }
 
 body {
-  background-color: var(--color-snuf-cream);
-  color: var(--color-snuf-brown-dark);
+  background-color: #FFFFFF;
+  color: var(--color-snuf-text);
   font-family: var(--font-sans);
 }
 
 ::selection {
-  background-color: var(--color-snuf-brown-light);
-  color: var(--color-snuf-brown-dark);
+  background-color: var(--color-snuf-orange-light);
+  color: var(--color-snuf-text);
 }
 
 html {
   scroll-behavior: smooth;
 }
 
+/* Article prose styles */
 .prose h2 {
-  color: var(--color-snuf-brown);
-  font-family: var(--font-serif);
+  color: var(--color-snuf-text);
+  font-family: var(--font-heading);
+  font-weight: 700;
   margin-top: 2em;
   margin-bottom: 0.75em;
 }
 
 .prose h3 {
-  color: var(--color-snuf-brown-dark);
-  font-family: var(--font-serif);
+  color: var(--color-snuf-text);
+  font-family: var(--font-heading);
+  font-weight: 600;
   margin-top: 1.5em;
   margin-bottom: 0.5em;
 }
@@ -48,7 +61,7 @@ html {
 }
 
 .prose a:hover {
-  color: var(--color-snuf-brown);
+  color: var(--color-snuf-text);
 }
 
 .prose img {
@@ -57,7 +70,7 @@ html {
 
 .prose blockquote {
   border-left-color: var(--color-snuf-orange);
-  background-color: var(--color-snuf-brown-light);
+  background-color: var(--color-snuf-orange-light);
   padding: 1rem 1.5rem;
   border-radius: 0 12px 12px 0;
 }
@@ -92,12 +105,6 @@ html {
   100% { background-position: 200% 0; }
 }
 
-@keyframes pawWalk {
-  0% { opacity: 0; transform: translateY(10px) rotate(-20deg); }
-  50% { opacity: 0.15; transform: translateY(0) rotate(-20deg); }
-  100% { opacity: 0; transform: translateY(-10px) rotate(-20deg); }
-}
-
 .animate-fade-in {
   animation: fadeInUp 0.6s ease-out forwards;
   opacity: 0;
@@ -122,11 +129,6 @@ html {
   animation: float 3s ease-in-out infinite;
 }
 
-.animate-shimmer {
-  background-size: 200% 100%;
-  animation: shimmer 3s ease-in-out infinite;
-}
-
 /* Scroll-triggered animations */
 .reveal {
   opacity: 0;
@@ -146,13 +148,22 @@ html {
 
 .card-hover:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 24px -8px rgba(59, 43, 31, 0.15);
+  box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.1);
 }
 
 /* Gradient text */
 .gradient-text {
-  background: linear-gradient(135deg, var(--color-snuf-orange), var(--color-snuf-brown));
+  background: linear-gradient(135deg, var(--color-snuf-orange), #D97706);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+/* Hide scrollbar for breed chips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

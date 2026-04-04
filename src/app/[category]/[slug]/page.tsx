@@ -86,7 +86,7 @@ export default async function ArticlePage({ params }: Props) {
               {cat?.name}
             </span>
 
-            <h1 className="text-2xl md:text-3xl lg:text-4xl font-serif font-bold text-white leading-snug mb-5">
+            <h1 className="text-2xl md:text-3xl lg:text-4xl font-heading font-bold text-white leading-snug mb-5">
               {frontmatter.title}
             </h1>
 
@@ -129,7 +129,7 @@ export default async function ArticlePage({ params }: Props) {
             <div className="flex-1 max-w-3xl">
               {/* Content card */}
               <div className="bg-white rounded-2xl shadow-sm border border-snuf-brown/5 p-8 md:p-12">
-                <div className="prose prose-lg max-w-none prose-headings:font-serif prose-p:text-snuf-brown-dark/75 prose-p:leading-relaxed prose-li:text-snuf-brown-dark/75">
+                <div className="prose prose-lg max-w-none prose-headings:font-heading prose-p:text-snuf-brown-dark/75 prose-p:leading-relaxed prose-li:text-snuf-brown-dark/75">
                   <MDXRemote source={content} components={mdxComponents} />
                 </div>
               </div>
@@ -167,7 +167,7 @@ export default async function ArticlePage({ params }: Props) {
                 {/* Newsletter mini CTA */}
                 <div className="bg-snuf-brown-dark rounded-2xl p-5 text-center">
                   <PawLogo size={24} className="text-snuf-orange mx-auto mb-3" />
-                  <p className="text-white text-sm font-serif font-bold mb-2">Snuf Nieuwsbrief</p>
+                  <p className="text-white text-sm font-heading font-bold mb-2">Snuf Nieuwsbrief</p>
                   <p className="text-white/50 text-xs mb-3">Wekelijks tips in je inbox</p>
                   <form action="#">
                     <input
@@ -193,7 +193,7 @@ export default async function ArticlePage({ params }: Props) {
               <section className="py-8">
                 <div className="mb-6">
                   <span className="text-sm font-semibold text-snuf-orange uppercase tracking-wider">Verder lezen</span>
-                  <h2 className="text-2xl font-serif font-bold text-snuf-brown-dark mt-1">
+                  <h2 className="text-2xl font-heading font-bold text-snuf-brown-dark mt-1">
                     Meer over {cat?.name?.toLowerCase()}
                   </h2>
                 </div>
