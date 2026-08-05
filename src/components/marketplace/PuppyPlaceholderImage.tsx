@@ -11,7 +11,7 @@ interface PuppyPlaceholderImageProps {
 const sizeMap = {
   sm: "h-40",
   md: "h-52",
-  lg: "h-72",
+  lg: "h-72 md:h-[28rem]",
 };
 
 export function PuppyPlaceholderImage({

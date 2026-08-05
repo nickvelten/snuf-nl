@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { showDemoNotice } from "@/components/ui/DemoToast";
 
 export function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);
@@ -57,13 +58,16 @@ export function MobileMenu() {
                 </Link>
               </li>
               <li className="pt-3">
-                <Link
-                  href="/marktplaats"
+                <button
+                  type="button"
                   className="block w-full text-center py-3 bg-snuf-orange text-white font-bold rounded-xl text-sm"
-                  onClick={() => setIsOpen(false)}
+                  onClick={() => {
+                    setIsOpen(false);
+                    showDemoNotice("Adverteren als fokker kan zodra Snuf.nl live gaat.");
+                  }}
                 >
                   Puppy plaatsen
-                </Link>
+                </button>
               </li>
             </ul>
           </nav>

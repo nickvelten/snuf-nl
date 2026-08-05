@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { popularBreeds } from "@/lib/puppies/breeds";
 import Link from "next/link";
+import Image from "next/image";
 
 export function MarketplaceHero() {
   const router = useRouter();
@@ -92,7 +93,7 @@ export function MarketplaceHero() {
         </form>
 
         {/* Popular breed chips */}
-        <div className="animate-fade-in-delay-3 flex flex-wrap justify-center gap-2">
+        <div className="animate-fade-in-delay-3 flex flex-wrap justify-center gap-2 mb-12">
           <span className="text-sm text-snuf-text-muted mr-1">Populair:</span>
           {popularBreeds.slice(0, 6).map((breed) => (
             <Link
@@ -104,6 +105,36 @@ export function MarketplaceHero() {
             </Link>
           ))}
         </div>
+
+        {/* Social proof — recent puppies */}
+        <Link
+          href="/marktplaats"
+          className="animate-fade-in-delay-3 group inline-flex items-center gap-4 px-5 py-3 rounded-2xl bg-white/70 backdrop-blur-sm border border-white shadow-sm hover:shadow-md transition-all"
+        >
+          <span className="flex -space-x-3">
+            {["luna", "pip", "rosie", "finn", "bo"].map((slug) => (
+              <Image
+                key={slug}
+                src={`/puppies/${slug}.jpg`}
+                alt=""
+                width={40}
+                height={40}
+                className="w-10 h-10 rounded-full object-cover ring-2 ring-white"
+              />
+            ))}
+          </span>
+          <span className="text-left">
+            <span className="block text-sm font-bold text-snuf-text group-hover:text-snuf-orange transition-colors">
+              22 puppy&apos;s beschikbaar
+            </span>
+            <span className="block text-xs text-snuf-text-muted">
+              bij 11 geverifieerde fokkers door heel Nederland
+            </span>
+          </span>
+          <svg className="w-4 h-4 text-snuf-text-light group-hover:text-snuf-orange group-hover:translate-x-0.5 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </Link>
       </div>
     </section>
   );

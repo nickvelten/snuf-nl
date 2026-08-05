@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { MobileMenu } from "./MobileMenu";
+import { DemoButton } from "@/components/ui/DemoButton";
 
 export function Header() {
   return (
@@ -41,12 +42,12 @@ export function Header() {
         </nav>
 
         <div className="hidden lg:block">
-          <Link
-            href="/marktplaats"
-            className="px-6 py-3 bg-snuf-orange hover:bg-snuf-orange/90 text-white text-base font-bold rounded-xl transition-colors"
+          <DemoButton
+            message="Adverteren als fokker kan zodra Snuf.nl live gaat."
+            className="px-6 py-3 bg-snuf-orange hover:bg-snuf-orange/90 text-white text-base font-bold rounded-xl transition-colors cursor-pointer"
           >
             Puppy plaatsen
-          </Link>
+          </DemoButton>
         </div>
 
         <MobileMenu />

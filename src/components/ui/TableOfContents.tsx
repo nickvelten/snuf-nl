@@ -17,12 +17,14 @@ export function TableOfContents() {
     if (!article) return;
 
     const elements = article.querySelectorAll("h2, h3");
-    const items: TOCItem[] = Array.from(elements).map((el) => ({
-      id: el.id,
-      text: el.textContent || "",
-      level: el.tagName === "H2" ? 2 : 3,
-    }));
-    setHeadings(items);
+    const frame = requestAnimationFrame(() => {
+      const items: TOCItem[] = Array.from(elements).map((el) => ({
+        id: el.id,
+        text: el.textContent || "",
+        level: el.tagName === "H2" ? 2 : 3,
+      }));
+      setHeadings(items);
+    });
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -36,7 +38,10 @@ export function TableOfContents() {
     );
 
     elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+    return () => {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+    };
   }, []);
 
   if (headings.length === 0) return null;

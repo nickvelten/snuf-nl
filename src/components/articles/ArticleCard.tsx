@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Article } from "@/lib/content";
 import { getCategoryBySlug } from "@/lib/categories";
 
@@ -13,7 +14,7 @@ export function ArticleCard({ article, featured = false }: ArticleCardProps) {
 
   return (
     <article
-      className={`group bg-white rounded-2xl overflow-hidden card-hover border border-snuf-brown/5 ${
+      className={`group bg-white rounded-2xl overflow-hidden card-hover border border-snuf-border ${
         featured ? "md:col-span-2 md:grid md:grid-cols-2" : ""
       }`}
     >
@@ -24,10 +25,12 @@ export function ArticleCard({ article, featured = false }: ArticleCardProps) {
           }`}
         >
           {image ? (
-            <img
+            <Image
               src={image}
               alt={title}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              fill
+              sizes="(max-width: 768px) 100vw, 33vw"
+              className="object-cover group-hover:scale-105 transition-transform duration-500"
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center text-5xl opacity-30">

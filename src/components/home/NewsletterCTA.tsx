@@ -2,6 +2,7 @@
 
 import { PawLogo } from "@/components/ui/PawLogo";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
+import { showDemoNotice } from "@/components/ui/DemoToast";
 
 export function NewsletterCTA() {
   return (
@@ -23,7 +24,10 @@ export function NewsletterCTA() {
           </p>
           <form
             className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto"
-            onSubmit={(e) => e.preventDefault()}
+            onSubmit={(e) => {
+              e.preventDefault();
+              showDemoNotice("De nieuwsbrief start zodra Snuf.nl live gaat.");
+            }}
           >
             <input
               type="email"

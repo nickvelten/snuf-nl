@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { getArticle, getArticlesByCategory, getAllArticles } from "@/lib/content";
-import { getCategoryBySlug } from "@/lib/categories";
+import { getCategoryBySlug, isValidCategory } from "@/lib/categories";
 import { createArticleMetadata } from "@/lib/metadata";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { TableOfContents } from "@/components/ui/TableOfContents";
@@ -22,7 +22,8 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props) {
   const { category, slug } = await params;
-  const article = getArticle(category as any, slug);
+  if (!isValidCategory(category)) return {};
+  const article = getArticle(category, slug);
   if (!article) return {};
   const { frontmatter } = article;
   return createArticleMetadata({
@@ -38,7 +39,8 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function ArticlePage({ params }: Props) {
   const { category, slug } = await params;
-  const article = getArticle(category as any, slug);
+  if (!isValidCategory(category)) notFound();
+  const article = getArticle(category, slug);
   if (!article) notFound();
 
   const cat = getCategoryBySlug(category);

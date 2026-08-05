@@ -20,7 +20,8 @@ export function createMetadata({
   const url = `${SITE_URL}${path}`;
 
   return {
-    title: fullTitle,
+    // Kale titel: de layout-template ("%s | Snuf.nl") voegt de site-naam al toe
+    title: title || SITE_NAME,
     description: fullDescription,
     openGraph: {
       title: fullTitle,

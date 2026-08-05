@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { createMetadata } from "@/lib/metadata";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 
@@ -28,7 +29,7 @@ export default function PrivacyPage() {
         <p>De informatie op Snuf.nl is met zorg samengesteld, maar vervangt nooit het advies van een dierenarts of gediplomeerd hondentrainer. Bij gezondheidsproblemen of gedragsproblemen raden we altijd aan om een professional te raadplegen.</p>
         <p>Snuf.nl is niet aansprakelijk voor schade die voortvloeit uit het gebruik van de informatie op deze website.</p>
         <h2>Contact</h2>
-        <p>Heb je vragen over ons privacybeleid? Neem dan <a href="/contact">contact</a> met ons op.</p>
+        <p>Heb je vragen over ons privacybeleid? Neem dan <Link href="/contact">contact</Link> met ons op.</p>
       </article>
     </div>
   );

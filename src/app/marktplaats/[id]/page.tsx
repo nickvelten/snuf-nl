@@ -6,6 +6,7 @@ import { PuppyPlaceholderImage } from "@/components/marketplace/PuppyPlaceholder
 import { PuppyHealthBadges } from "@/components/marketplace/PuppyHealthBadges";
 import { PuppyDetailSidebar } from "@/components/marketplace/PuppyDetailSidebar";
 import { BreederProfile } from "@/components/marketplace/BreederProfile";
+import { DemoButton } from "@/components/ui/DemoButton";
 import { SITE_URL } from "@/lib/metadata";
 
 interface PuppyDetailPageProps {
@@ -144,9 +145,12 @@ export default async function PuppyDetailPage({ params }: PuppyDetailPageProps) 
                 </p>
                 <p className="text-xs text-snuf-text-muted">{puppy.breed}</p>
               </div>
-              <button className="px-6 py-3 bg-snuf-orange text-white font-bold rounded-xl text-sm">
+              <DemoButton
+                message="Veilig contact met de fokker verloopt straks via Snuf.nl."
+                className="px-6 py-3 bg-snuf-orange text-white font-bold rounded-xl text-sm cursor-pointer"
+              >
                 Neem contact op
-              </button>
+              </DemoButton>
             </div>
           </div>
         </div>

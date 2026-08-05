@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { categories } from "@/lib/categories";
+import { DemoButton } from "@/components/ui/DemoButton";
 
 export function Footer() {
   return (
@@ -20,7 +21,7 @@ export function Footer() {
             <h4 className="font-heading font-bold text-white mb-4">Marktplaats</h4>
             <ul className="space-y-2">
               <li><Link href="/marktplaats" className="text-sm text-white/50 hover:text-snuf-orange transition-colors">Puppy zoeken</Link></li>
-              <li><Link href="/marktplaats" className="text-sm text-white/50 hover:text-snuf-orange transition-colors">Puppy plaatsen</Link></li>
+              <li><DemoButton message="Adverteren als fokker kan zodra Snuf.nl live gaat." className="text-sm text-white/50 hover:text-snuf-orange transition-colors cursor-pointer">Puppy plaatsen</DemoButton></li>
               <li><Link href="/quiz" className="text-sm text-white/50 hover:text-snuf-orange transition-colors">Rassenwijzer</Link></li>
             </ul>
           </div>

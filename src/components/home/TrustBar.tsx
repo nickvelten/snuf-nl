@@ -1,6 +1,6 @@
 export function TrustBar() {
   return (
-    <section className="bg-emerald-600 py-5">
+    <section className="bg-gradient-to-r from-snuf-teal to-emerald-600 py-5">
       <div className="max-w-6xl mx-auto px-4">
         <div className="flex flex-wrap justify-center gap-6 md:gap-14">
           <div className="flex items-center gap-3">

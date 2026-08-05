@@ -1,10 +1,15 @@
 "use client";
 
+import { showDemoNotice } from "@/components/ui/DemoToast";
+
 export function FavoriteButton() {
   return (
     <button
-      className="absolute top-3 right-3 w-9 h-9 flex items-center justify-center rounded-full bg-white/90 backdrop-blur-sm shadow-sm hover:bg-white transition-colors"
-      onClick={(e) => { e.preventDefault(); }}
+      className="absolute top-3 right-3 w-9 h-9 flex items-center justify-center rounded-full bg-white/90 backdrop-blur-sm shadow-sm hover:bg-white transition-colors cursor-pointer"
+      onClick={(e) => {
+        e.preventDefault();
+        showDemoNotice("Favorieten bewaren kan in de volledige versie.");
+      }}
       aria-label="Bewaren"
     >
       <svg className="w-5 h-5 text-snuf-text-muted hover:text-snuf-orange transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
